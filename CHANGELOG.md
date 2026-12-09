@@ -1,3 +1,26 @@
+## [V2.4] - 2026-12-04 (双源联网直采 · 定向角色解析 · 双语权重编排 · 饰品剥离 / Dual-Source Live Fetch, Targeted Characters, Bilingual Board & Accessory Filter)
+
+### 简体中文
+**✦ 双源防重采集、定向角色命中、双语权重编排与饰品过滤升级**
+- **Danbooru / Civitai 双源联网直采与跨源容灾**：设置页支持自由切换默认直采源——默认 `Danbooru`（多源并发竞速 + 1.35s 首选优先窗口）或 `Civitai`（支持 80+ 热门底模生态筛选、可选本机硬件加密 API 令牌与 15 分钟内存蓄水池连采 `0ms` 瞬出）；任一通道受阻时自动跨源容灾回退，全面打通首页「🌐 灵感直采」、清洗页「🌐 抓一条来洗」与批量直采（1~100 条）。
+- **1500 条持久化跨会话去重 & 提示词质量门禁**：双源共享跨单次、跨批量与跨重启的 1500 条去重指纹缓存并自动翻页寻新；自动剥离 `<lora:...>`、拦截 ComfyUI 节点 JSON 碎片与纯画质废词。
+- **批量定向角色智能直采**：批量生成弹窗选中「🌐 联网直采批量生成」时按需露出极简定向条，支持临时切源、直接输入中/英文角色名或场景词（如 `Makima` / `玛奇玛` / `Naruto` / `kimono`）及一键「填入当前角色」；底层双轨自动解析规范词条并绕过匿名 2 标签上限，定向搜索绝不静默糊弄返回无关热门图。
+- **权重编排 · 按需双语释义**：权重编排右上角新增「双语释义」开关，复用现有四引擎在线翻译与内存缓存，以静奢同色系双行胶囊对照英文词义，一目了然精准点 `×` 删词、单击暂禁或滚轮调权（默认关闭，英文界面自动隐藏，桌面端与 WebUI 实时同步）。
+- **清洗工作台 · 精准剥离饰品配饰**：新增「剔除饰品配饰 (头饰/耳饰/项链等)」，一键剔除发卡、发带、耳环、项圈、项链、手镯、戒指、腰链、胸针、帽冠、面纱、眼镜等陌生饰物，同时严格保护兽耳、双角、羽翼、光环等角色本体特征以及常规服装、光学描写词零误伤。
+- **系统语言自适应、五种语言离线 HTML 指南与网络容错加固**：首次启动按操作系统自动适配五种语言（简/繁/英/日/韩），桌面离线 HTML 指南文件名与全页内容同步对应语言彻底消除混排；新增 Windows 残留失效本地代理（`WinError 10061`）自动克隆干净请求绕过直连重试机制。
+- **无损覆盖升级**：直接运行 `hsMuse_V2.4_Setup.exe` 覆盖安装即可 100% 保留原有个人数据、自建角色、词库、音乐与外置 `models/` 目录（`hsMuse_V2.4.exe` 仅作绿色便携备用）。
+
+### English
+**✦ Dual-Source Live Fetch, Targeted Character Resolution, Bilingual Weight Board & Accessory Stripper**
+- **Dual-Source Live Fetch & Automatic Failover**: Switch defaults in Setup between `Danbooru` (multi-source race with 1.35s priority window) and `Civitai` (80+ base model ecosystems, optional hardware-encrypted API token, and a 15-minute in-memory buffer for `0ms` consecutive rolls), with automatic cross-source failover across Studio fetch, Cleaner fetch, and 1–100 Batch Fetch.
+- **1,500-Item Persistent Deduplication & Quality Gate**: Shared deduplication fingerprint cache across single rolls, batches, and restarts with automatic pagination; automatically strips `<lora:...>` tags and blocks ComfyUI JSON fragments and filler-only prompts.
+- **Targeted Character Batch Fetching**: Selecting Live Batch Tag Fetch reveals an on-demand target bar with quick source switching, direct character/keyword input (e.g., `Makima`, `Naruto`, `kimono`), and **Use Current Char**; dual-track resolution maps aliases to canonical tags and bypasses Danbooru's anonymous 2-tag limit.
+- **On-Demand Bilingual Weight Board**: Added a **Bilingual** toggle inside Weight Board (hidden in English UI) powered by the 4-engine translator and memory cache for clean two-line gloss chips across Desktop and WebUI.
+- **Cleaner Accessory Stripper**: Added **Strip Accessories (Jewelry/Headwear)** to remove headwear, earrings, chokers, necklaces, waist chains, bracelets, hats, and glasses while safeguarding core character traits (animal ears, horns, wings, halos), outfits, and lighting terms.
+- **OS Language Auto-Detection, Localized Guides & Network Resilience**: Auto-adapts to OS language on first launch with fully localized 5-language offline HTML guides; automatically bypasses stale Windows proxy ports (`WinError 10061`) using clean cloned requests on direct retry.
+- **Seamless Upgrade**: Run `hsMuse_V2.4_Setup.exe` over any existing installation to preserve 100% of your local data, custom presets, music, and external `models/` (`hsMuse_V2.4.exe` is for portable single-file use only).
+
+---
 ## [V2.3] - 2026-11-28 (五种语言全补齐 · 体验闭环 & 稳定性升级 / Full 5-Language Parity, Workflow Polish & Stability)
 
 ### 简体中文
